@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Game Ular</h1>
+<!-- Ini adalah canvas -->
+    <canvas id="gameCanvas" width="1000" height="400" style="border:1px solid #000000;">
+</canvas>
+<!-- ini div untuk score dan button -->
+<div class="info">
+    <p>Score : <span id="score"></span> 0 </p>
+
+    <p>High Score : <span id="highScore"></span> 0 </p>
+    <p id="gameOver" style="display: none; color: red;">Game Over</p>
+    <button id="startButton" onclick="startGame()">Start Game</button>
+    <button id="restartButton" onclick="resetGame()" style="display: none;">Restart Game</button>
+
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

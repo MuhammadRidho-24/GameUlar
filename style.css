@@ -1,0 +1,35 @@
+/* style body */
+body {
+    text-align: center;
+    font-family: inherit ;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/* mengubah canvas */
+canvas {
+    border: 1px solid #ccc;
+    background-color: transparent;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: black;
+
+}
+/* style button */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #1e6020;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.info {
+    margin: 10px;
+}
